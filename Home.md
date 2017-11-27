@@ -1,0 +1,1 @@
+![](https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwj8z-vB49_XAhUH2yYKHQYpCkgQjRwIBw&url=http%3A%2F%2Fwww.castlemicrowave.com%2Fprincipals%2Fmaury-microwave%2F&psig=AOvVaw2DKg-Sx432For3_z7E8bam&ust=1511907237761525)Welcome to the maurylogo wiki!
